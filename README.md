@@ -24,8 +24,8 @@ El diseño es moderno y responsivo, utilizando estilos como transparencias, somb
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [Pega aquí tu enlace]  
-Deploy: [LINK](http://yomidev.github.io/newsletter/)
+Repositorio en GitHub: https://github.com/anakgomez23-maker/Contact
+Deploy: https://anakgomez23-maker.github.io/Contact/
 ---
 
 ## 📝 Reflexión
