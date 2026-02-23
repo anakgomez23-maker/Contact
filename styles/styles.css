@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face{
+    font-family: "Poppins";
+    src:url(../Poppins/Poppins-Italic.ttf)
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background: url("../resources/background@2x.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+main {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+  text-align: center; 
+}
+
+.logo {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+.logo img {
+  width: 90px;
+}
+main > div {
+  margin-top: 80px; 
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  
+}
+
+section {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.15);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+section div {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+label {
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+input, select, textarea {
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background-color: white;
+  color:black;
+  
+}
+input::placeholder, textarea::placeholder {
+  color: black; 
+}
+
+select {
+  appearance: none;         
+  -webkit-appearance: none; 
+  -moz-appearance: none;    
+  background-image: url("../resources/Expand_down.svg"); 
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 14px;
+  padding-right: 45px; 
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+section div:nth-child(5) {
+  grid-column: span 2;
+}
+
+button {
+  grid-column: span 2;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: white;
+  color: #6649ce;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 0.5px;
+
+}
+
+button:hover {
+  background-color:pink;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+
+  h1 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  main {
+    padding-top: 30px;
+  }
+  section {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  section div:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  button {
+    grid-column: span 1;
+  }
+
+  input, select, textarea {
+    font-size: 16px;
+  }
+
+}
